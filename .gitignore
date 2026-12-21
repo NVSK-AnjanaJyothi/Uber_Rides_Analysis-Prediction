@@ -13,3 +13,6 @@ __pycache__/
 Taxi_fare_dataset/
 uber_ml_ready.csv
 uber_small_with_datetime.csv
+
+Run_Uber_Analysis_&_Prediction_app.bat
+Uber_Rides_Analysis-Prediction/
