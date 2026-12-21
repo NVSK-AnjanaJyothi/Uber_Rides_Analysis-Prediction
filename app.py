@@ -199,11 +199,11 @@ if uploaded_file is not None:
         # ===============================
         if 'Date/Time' in df.columns:
             df['pickup_hour'] = df['Date/Time'].dt.hour
-            df['day_of_week'] = df['Date/Time'].dt.weekday
+            df['day_of_week'] = df['Date/Time'].dt.day_of_week
             df['is_night'] = df['pickup_hour'].apply(lambda x: 1 if x >= 20 or x <= 6 else 0)
 
         if all(col in df.columns for col in ['pickup_latitude','pickup_longitude','dropoff_latitude','dropoff_longitude']):
-            df['distance'] = ((df['pickup_latitude'] - df['dropoff_latitude'])**2 + 
+            df['distance'] = ((df['pickup_latitude'] - df['dropoff_latitude'])**2 +
                               (df['pickup_longitude'] - df['dropoff_longitude'])**2) ** 0.5
 
         # ===============================
@@ -289,7 +289,7 @@ if uploaded_file is not None:
                     distance = st.number_input("Distance (approx)", min_value=0.0)
                     pl = plo = dl = dlo = 0
 
-       
+
 
     # ===============================
     # OTHER INPUTS (UNCHANGED)

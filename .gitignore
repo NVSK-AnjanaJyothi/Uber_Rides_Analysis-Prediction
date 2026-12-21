@@ -1,0 +1,15 @@
+# Python virtual environment
+uber_env/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local datasets
+Taxi_fare_dataset/
+uber_ml_ready.csv
+uber_small_with_datetime.csv
