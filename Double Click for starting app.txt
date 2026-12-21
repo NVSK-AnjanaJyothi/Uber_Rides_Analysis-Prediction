@@ -1,0 +1,5 @@
+@echo off
+cd /d F:\Uber_Ride_Prediction
+call uber_env\Scripts\activate
+streamlit run app.py
+pause

@@ -29,7 +29,7 @@ if uploaded_file is not None:
 
     # ✅ Proper file loading
     uploaded_file.seek(0)
-    df = pd.read_csv(uploaded_file, nrows=50000)
+    df = pd.read_csv(uploaded_file, nrows=50000, encoding="utf-16")
 
     # ===============================
     # 🧹 PREPROCESSING (only if exists)
